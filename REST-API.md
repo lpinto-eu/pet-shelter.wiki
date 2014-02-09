@@ -11,7 +11,7 @@ POST | Create a new resource. Full resource data must be provided
 
 ### Operation on a single resource
 
-&lt;resources&gt;/:id
+&lt;resource&gt;/:id
 
 | Operation | Description
 | ---- |:----
