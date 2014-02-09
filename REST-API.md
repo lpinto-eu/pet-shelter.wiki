@@ -11,6 +11,8 @@ POST | Create a new resource. Full resource data must be provided
 
 ### Operation on a single resource
 
+&lt;resources&gt;/:id
+
 | Operation | Description
 | ---- |:----
 GET    | Retrieves or a single resource for the given ID 
@@ -39,4 +41,16 @@ cTime | Date | Time of creation on the system
 sterilised | Boolean | Represents the capability to reproduce. 
 foto | String(base64) | A picture
 notes | String | Free text area
+
+
+
+
+
+
+
+
+
+
+
+
 
