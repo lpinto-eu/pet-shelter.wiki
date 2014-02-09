@@ -1,5 +1,3 @@
-# Rest API
-
 ## Operations
 
 ### Operations on a resource group
