@@ -7,7 +7,7 @@
 GET | Retrieves a list of resources. 
 POST | Create a new resource. Full resource data must be provided
 
-### Operation on a single resource
+### Operations on a single resource
 
 &lt;resource-name&gt;/:id
 
