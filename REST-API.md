@@ -1,4 +1,4 @@
-# HTTP Operations
+# Rest API
 
 ## Operations
 
@@ -11,7 +11,7 @@ POST | Create a new resource. Full resource data must be provided
 
 ### Operation on a single resource
 
-&lt;resource&gt;/:id
+&lt;resource-name&gt;/:id
 
 | Operation | Description
 | ---- |:----
