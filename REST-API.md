@@ -21,7 +21,10 @@ DELETE | Remove a given resource from the system.
 
 | Name | Description
 | ---- |:----
+user | Application user
+session | Application user's session
 animal | A registered animal on the system
+organization | An animal shelter institution
 
 ## Data Structures
 
