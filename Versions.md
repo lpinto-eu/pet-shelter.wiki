@@ -1,6 +1,10 @@
 # Pet Shelter Versions
 
-## 0.1 - CRUD Animals
+### 2.1 - Relation between orgs and users
+
+## 2.0 - CRUD Organizations
+
+### 0.1 - CRUD Animals
 
 ## 1.0 - CRUD Animals + Organizations
 Changes:
